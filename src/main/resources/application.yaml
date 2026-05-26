@@ -4,8 +4,8 @@ spring:
 
   datasource:
     url: jdbc:mysql://localhost:3306/gym?createDatabaseIfNotExist=true
-    username: ${DATABASE_USERNAME}
-    password: ${DATABASE_PASSWORD}
+    username: ${DATABASE_USERNAME:root}
+    password: ${DATABASE_PASSWORD:123456}
 
   jpa:
     hibernate:
@@ -14,3 +14,7 @@ spring:
     properties:
       hibernate:
         format_sql: true
+
+jwt:
+  expiration: ${JWT_EXPIRATION:900000}
+  key: ${JWT_KEY:8YLnvgJh6!jzzGaFK4Av#gkdreD=&GnJZhwO4-p9lXy#N1zJs#XlaE2XhiuK1xR44PSqpd7N7e#cZs#V0R6TBVTb!R4CVtzkIGV$OM1dfvkO5MY#ew6i-zHVPzGmLjp$k_e==HmpJfHf4gOBv$BOdUNp9FHECjCIIABpWZgt_8gfMDeqG4PXMx9DckQIuiYLr1NSf4BWVh3Fm616#KG!EA1TC$_sG94Be5h4rPpqJpXoDMZ3tKE$!2W#9xJFUjkffT3e$IcdorJisoSJWWko6KKsytwCYfeOHWjZgfzXxfekNojmFeL5kvXoPKHmTQ6_RVo!IwEX-&&!84WDHw#q3bE!}
