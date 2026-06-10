@@ -3,7 +3,7 @@ spring:
     name: spring-boot-essentials-data-jpa
 
   datasource:
-    url: jdbc:mysql://localhost:3306/gym?createDatabaseIfNotExist=true
+    url: jdbc:mysql://localhost:3306/gym_security?createDatabaseIfNotExist=true
     username: ${DATABASE_USERNAME:root}
     password: ${DATABASE_PASSWORD:123456}
 
